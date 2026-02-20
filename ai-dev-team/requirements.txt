@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+groq
+gitpython
+python-dotenv
+langchain-groq
